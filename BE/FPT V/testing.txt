@@ -1,0 +1,9 @@
+- First, we need to address the issue of any face passing in front of the camera. Suggestion: after the algorithm recognizes a face standing in front of the camera, an information panel will appear asking the person to stay still for 1-2 seconds. At the same time, the vector algorithm will be executed for recognition.
+
+- The second issue is the continuous camera check. We will add an IF condition: if the person has already checked in today, they will not be able to check in again and only a notification showing 'already checked in' will appear.
+
+- We are having an issue where the same face can be added to the database multiple times. This leads to checking in two pieces of information at once. Recommended: add a defense mechanism when adding a new face to the database.
+
+- I noticed that I can completely add my new face while partially covering my face. This leads to inaccuracies in face analysis later on. Solution: add a mechanism to verify the face before storing it in the database, possibly requiring the user to retake the photo...
+
+- I noticed that the system tends to fabricate faces. For a new face not in the database, it will try to match it with the closest face in the database. Solution: add a face verification mechanism, display a dialog indicating the face is not recognized. 
